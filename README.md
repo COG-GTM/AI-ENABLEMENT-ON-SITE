@@ -24,7 +24,7 @@ it on GitHub is fine; running it needs a local copy. Pick one:
 3. **Let Devin do it:** paste the repository URL into Devin Desktop and say `clone this and open it`.
    Works only if the laptop is allowed to reach github.com.
 
-Nothing to install afterwards: Python 3.10+ is the only requirement (a C/C++ compiler and `make` are
+Nothing to install afterwards: Python 3.10+ is the only requirement (`git`, a C/C++ compiler and `make` are
 optional; see [Prove it works](#prove-it-works-30-seconds-offline)).
 
 ## Start here (2 minutes)
@@ -360,9 +360,9 @@ outputs/             where generated decks, briefs, and reports land (not commit
 
 The commands below call `python`. Where only `python3` exists (Ubuntu 24.04, macOS: the shell says
 `python: command not found`), type `python3` instead, or on Ubuntu run `sudo apt install python-is-python3`.
-`check_repo.py` and `golden_path.py` pass only with a C compiler, a C++ compiler, and `make` on the
-PATH (Ubuntu: `sudo apt install build-essential`); without them each reports one failing test. The
-two `make` lines need them too. Every other line runs on Python alone.
+`check_repo.py` and `golden_path.py` pass only with `git`, a C compiler, a C++ compiler, and `make`
+on the PATH (Ubuntu: `sudo apt install git build-essential`; a Download ZIP copy needs `git` installed
+too); without them each reports a failing test. The two `make` lines need the compilers and `make`. Every other line runs on Python alone.
 
 ```bash
 python tools/doctor.py                # is this laptop ready? (2 seconds, prints READY)
@@ -390,8 +390,8 @@ python tools/build_deck.py use-cases/reusable-pipeline/deck.json outputs/reusabl
 Open `outputs/example-deck.html` in the browser preview to see a finished deck, or
 `outputs/example-deck.pptx` in a PowerPoint-compatible viewer (checked with LibreOffice Impress).
 
-Requirements: Python 3.10+. Optional: a C compiler, a C++ compiler, and `make` (Ubuntu: `build-essential`)
-for the C tests and an all-green `check_repo.py` / `golden_path.py`. No Python packages to install.
+Requirements: Python 3.10+. Optional: a C compiler, a C++ compiler, and `make` for the C tests; those plus
+`git` for an all-green `check_repo.py` / `golden_path.py` (Ubuntu: `sudo apt install git build-essential`). No Python packages to install.
 
 ## Words you will see
 
