@@ -24,8 +24,9 @@ it on GitHub is fine; running it needs a local copy. Pick one:
 3. **Let Devin do it:** paste the repository URL into Devin Desktop and say `clone this and open it`.
    Works only if the laptop is allowed to reach github.com.
 
-Nothing to install afterwards: Python 3.10+ is the only requirement (`git`, a C/C++ compiler and `make` are
-optional; see [Prove it works](#prove-it-works-30-seconds-offline)).
+The workflows need only Python 3.10+. The checks (`check_repo.py`, which the first prompt below and `/tour`
+run, and `golden_path.py`) pass only with `git`, a C/C++ compiler and `make` installed too, even on a ZIP
+copy; see [Prove it works](#prove-it-works-30-seconds-offline).
 
 ## Start here (2 minutes)
 
