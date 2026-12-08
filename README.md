@@ -148,8 +148,8 @@ pipeline dry run on the fixtures and checks the counts).
 The repository is a practice board. Run the moves here, then point them at your own firmware.
 
 - **"What happens if we swap this chip?"** Add a JSON file for the real part to
-  `example-system/parts/`: copy an existing IMU file (`imu-b.json`), name it `<your-part>.json` with
-  the same `id` inside, and replace every data-sheet value. `tools/what_if.py` reads `interface`,
+  `example-system/parts/`: copy an existing IMU file (`imu-b.json`), name it `<your-part>.json`, set
+  its `id` to `<your-part>` too, and replace every data-sheet value. `tools/what_if.py` reads `interface`,
   `supply_v`, `active_current_ma`, `odr_hz`, `accel_lsb_per_g`, `gyro_lsb_per_dps`, `who_am_i`,
   `read_bytes_per_sample`, and `package` (plus `i2c_address` for an I2C part) and stops with a
   `KeyError` if one is missing. Then `/what-if-part-swap Replace imu-a with <your-part>`. Devin recomputes the power and timing budget,
