@@ -151,8 +151,9 @@ The repository is a practice board. Run the moves here, then point them at your 
   `example-system/parts/`: copy an existing IMU file (`imu-b.json`), name it `<your-part>.json`, set
   its `id` to `<your-part>` too, and replace every data-sheet value. `tools/what_if.py` reads `interface`,
   `supply_v`, `active_current_ma`, `odr_hz`, `accel_lsb_per_g`, `gyro_lsb_per_dps`, `who_am_i`,
-  `read_bytes_per_sample`, and `package` (plus `i2c_address` for an I2C part) and stops with a
-  `KeyError` if one is missing. Then `/what-if-part-swap Replace imu-a with <your-part>`. Devin recomputes the power and timing budget,
+  `read_bytes_per_sample`, and `package`, and stops with a `KeyError` if one is missing. An I2C part
+  also needs `i2c_address` as a hex string like `"0x6B"`; without it the bus-collision check with the
+  temperature sensor is skipped silently. Then `/what-if-part-swap Replace imu-a with <your-part>`. Devin recomputes the power and timing budget,
   flags bus, voltage, and scale-factor breaks, lists which documents and drivers change, and gives a
   verdict. Try it now with the parts already there: `imu-a` (current), `imu-b`, `imu-c`, `can-xcvr`.
 - **"Write the test before the fix."** `/tdd Make the temperature fault flag latch until two good
