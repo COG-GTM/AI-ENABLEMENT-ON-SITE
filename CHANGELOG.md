@@ -3,6 +3,27 @@
 All notable changes to this repository are documented in this file. Entries are
 grouped by week and reference the pull request that merged each change.
 
+## Week of 2026-12-18 to 2026-12-25
+
+No pull requests were merged this week (2026-12-18 16:00 UTC to
+2026-12-25 16:00 UTC).
+
+### Features
+
+- None this week.
+
+### Bug Fixes
+
+- None this week.
+
+### Improvements
+
+- None this week.
+
+### Breaking Changes
+
+- None this week.
+
 ## Week of 2026-12-11 to 2026-12-18
 
 No pull requests were merged this week (2026-12-11 16:00 UTC to
